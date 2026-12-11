@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Marca do Rostro: cantos de mira em papel, rosto sólido em tinta e a linha de leitura. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- cantos de mira -->
+    <path
+        android:pathData="M32,44 L32,37 Q32,32 37,32 L44,32 M64,32 L71,32 Q76,32 76,37 L76,44 M76,64 L76,71 Q76,76 71,76 L64,76 M44,76 L37,76 Q32,76 32,71 L32,64"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeColor="#F3EFE7"
+        android:fillColor="#00000000" />
+    <!-- rosto -->
+    <path
+        android:pathData="M54,38.5 C45.8,38.5 41,45.5 41,54 C41,62.5 46.6,69.5 54,69.5 C61.4,69.5 67,62.5 67,54 C67,45.5 62.2,38.5 54,38.5 Z"
+        android:fillColor="#16141A" />
+    <!-- linha de leitura -->
+    <path
+        android:pathData="M37,54 L71,54"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeColor="#F3EFE7" />
+</vector>

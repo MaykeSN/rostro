@@ -1,0 +1,15 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+/.kotlin
+
+# modelos de embedding sao grandes: ficam fora do versionamento
+/app/src/main/assets/*.onnx
+/build-shots

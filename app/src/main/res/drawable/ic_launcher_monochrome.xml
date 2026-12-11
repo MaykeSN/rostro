@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Versão monocromática (ícones temáticos do Android 13+): só alfa conta, então a linha vira um corte no rosto. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M32,44 L32,37 Q32,32 37,32 L44,32 M64,32 L71,32 Q76,32 76,37 L76,44 M76,64 L76,71 Q76,76 71,76 L64,76 M44,76 L37,76 Q32,76 32,71 L32,64"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeColor="#FFFFFFFF"
+        android:fillColor="#00000000" />
+    <path
+        android:fillType="evenOdd"
+        android:pathData="M54,38.5 C45.8,38.5 41,45.5 41,54 C41,62.5 46.6,69.5 54,69.5 C61.4,69.5 67,62.5 67,54 C67,45.5 62.2,38.5 54,38.5 Z M39,52.5 L69,52.5 L69,55.5 L39,55.5 Z"
+        android:fillColor="#FFFFFFFF" />
+</vector>
